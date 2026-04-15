@@ -1,0 +1,10 @@
+.env
+.venv/
+.mypy_cache/
+.jupyter_runtime/
+.jupyter_data/
+.mplconfig/
+__pycache__/
+*.pyc
+.DS_Store
+

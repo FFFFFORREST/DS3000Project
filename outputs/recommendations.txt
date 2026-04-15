@@ -1,0 +1,6 @@
+               track_name                                                             artist_name artist_genres  track_popularity  artist_popularity  album_release_year  similarity_score
+             Life Goes On                                                             Oliver Tree           NaN                76                 70              2021.0          0.910314
+                     Body                                                     Loud Luxury, Brando           NaN                80                 68              2017.0          0.897560
+            The Wellerman Caleb Hyles, Anthony Vincent, Jonathan Young, PelleK, NateWantsToBattle           NaN                45                 57              2021.0          0.892427
+Sway to My Beat in Cosmos                                                  Robin, HOYO-MiX, Chevy           NaN                58                 48              2024.0          0.885765
+           Never Go Wrong                                                 Nicky Youre, david hugo           NaN                53                 64              2023.0          0.833717

@@ -1,0 +1,32 @@
+rows: 214
+columns: 22
+unique_tracks: 214
+unique_artists: 158
+
+Missing values:
+preview_url            214
+artist_genres          106
+album_release_year      17
+album_release_date      17
+playlist_added_at        0
+album_name               0
+duration_min             0
+artist_followers         0
+artist_popularity        0
+primary_artist_name      0
+album_total_tracks       0
+album_id                 0
+
+Numeric summary:
+                    count          mean           std       min          25%          50%           75%           max
+track_popularity    214.0  6.146262e+01  2.440457e+01      0.00      50.0000       68.000  8.000000e+01  9.200000e+01
+duration_ms         214.0  2.250116e+05  6.353321e+04  44893.00  191884.2500   219837.000  2.457692e+05  5.589330e+05
+explicit            214.0  8.878505e-02  2.851001e-01      0.00       0.0000        0.000  0.000000e+00  1.000000e+00
+track_number        214.0  4.364486e+00  4.589010e+00      1.00       1.0000        3.000  5.000000e+00  2.900000e+01
+preview_url           0.0           NaN           NaN       NaN          NaN          NaN           NaN           NaN
+album_total_tracks  214.0  1.208411e+01  8.099292e+00      1.00       9.0000       12.000  1.500000e+01  5.900000e+01
+artist_popularity   214.0  6.862150e+01  1.717711e+01     13.00      58.0000       71.000  8.275000e+01  9.700000e+01
+artist_followers    214.0  1.824691e+07  3.311818e+07    744.00  323293.2500  2696050.500  1.935309e+07  1.552597e+08
+duration_min        214.0  3.750093e+00  1.058806e+00      0.75       3.1975        3.665  4.097500e+00  9.320000e+00
+album_release_year  197.0  2.008269e+03  1.387384e+01   1965.00    2004.0000     2012.000  2.018000e+03  2.025000e+03
+genre_count         214.0  8.551402e-01  1.067025e+00      0.00       0.0000        1.000  1.000000e+00  5.000000e+00
